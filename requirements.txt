@@ -1,10 +1,12 @@
 streamlit>=1.40.0
 streamlit-webrtc==0.47.1
+av==12.3.0
 tornado==6.2
 numpy==1.26.4
-mediapipe==0.10.35
+mediapipe==0.10.21
 opencv-python-headless==4.8.0.76
 pandas==2.2.3
 groq>=0.12.0
 gtts==2.5.3
-python-dotenv==1.2.2
+python-dotenv==1.2.1
+urllib3==1.26.20

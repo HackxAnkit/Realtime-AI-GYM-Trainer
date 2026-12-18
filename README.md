@@ -165,22 +165,24 @@ docker run -p 7860:7860 ai-gym-trainer
 ```
 streamlit>=1.40.0
 streamlit-webrtc==0.47.1
+av==12.3.0
 tornado==6.2
 numpy==1.26.4
-mediapipe==0.10.35
+mediapipe==0.10.21
 opencv-python-headless==4.8.0.76
 pandas==2.2.3
 groq>=0.12.0
 gtts==2.5.3
-python-dotenv==1.2.2
+python-dotenv==1.2.1
+urllib3==1.26.20
 ```
 
 ---
 
 ## 👤 Author
 
-**Himanshu Singh Yadav**
-- GitHub: [@Himanshusinghyadavup61](https://github.com/Himanshusinghyadavup61)
+**Ankit Bhandari**
+- GitHub: [@Hackxankit](https://github.com/Hackxankit)
 
 ---
 
